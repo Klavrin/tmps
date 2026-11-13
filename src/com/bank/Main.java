@@ -20,6 +20,7 @@ import com.bank.repository.TransactionRepository;
 import com.bank.service.AccountNumberGenerator;
 import com.bank.service.InterestService;
 import com.bank.service.TransactionService;
+import com.bank.structural.StructuralDemo;
 
 import java.math.BigDecimal;
 import java.util.List;
@@ -29,6 +30,11 @@ public class Main {
   public static void main(String[] args) {
     if (args.length > 0 && args[0].equals("--creational")) {
       CreationalDemo.run();
+      return;
+    }
+
+    if (args.length > 0 && args[0].equals("--structural")) {
+      StructuralDemo.run();
       return;
     }
 

@@ -1,6 +1,7 @@
 # Banking System — SOLID Principles (S, O, L)
 
 > **Lab 1 — Creational Design Patterns:** see [LAB1.md](LAB1.md) and run `./run.sh --creational`.
+> **Lab 2 — Structural Design Patterns:** see [LAB2.md](LAB2.md) and run `./run.sh --structural`.
 
 A small banking system written in plain Java. It shows the first three SOLID principles:
 
