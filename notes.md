@@ -68,3 +68,30 @@ Pros:
 Cons:
 
 - Difficult to provide a common interface for classes whose functionality differs too much
+
+## Flyweight
+
+Fit more objects into the available amount of RAM by sharing state.
+
+Pros:
+
+- Save lots of RAM
+
+Cons:
+
+- You might be trading RAM for CPU cycles
+- The code becomes much more complicated
+
+## Proxy
+
+Provide a placeholder for another object.
+
+Pros:
+
+- The proxy works even if the service object is not available
+- Open/Closed principle. Introduce more proxies without changing the service or clients.
+
+Cons:
+
+- The code may become more complicated
+- The response from the service might get delayed
