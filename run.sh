@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Compiles every .java file in src/ into out/ and starts the app.
-# Pass --demo for the SOLID walkthrough or --creational or --structural for the design-pattern demos.
+# Pass --demo for the SOLID walkthrough or --creational, --structural or --behavioral for the design-pattern demos.
 set -euo pipefail
 cd "$(dirname "$0")"
 

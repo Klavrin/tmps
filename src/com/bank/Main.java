@@ -5,6 +5,7 @@ import com.bank.account.CheckingAccount;
 import com.bank.account.FixedDepositAccount;
 import com.bank.account.SavingsAccount;
 import com.bank.account.WithdrawableAccount;
+import com.bank.behavioral.BehavioralDemo;
 import com.bank.creational.CreationalDemo;
 import com.bank.creational.singleton.BankConfig;
 import com.bank.exception.InsufficientFundsException;
@@ -35,6 +36,11 @@ public class Main {
 
     if (args.length > 0 && args[0].equals("--structural")) {
       StructuralDemo.run();
+      return;
+    }
+
+    if (args.length > 0 && args[0].equals("--behavioral")) {
+      BehavioralDemo.run();
       return;
     }
 
